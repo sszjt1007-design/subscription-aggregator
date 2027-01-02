@@ -24,7 +24,7 @@
       "name": "morpheusadam",
       "url": "https://cdn.jsdelivr.net/gh/morpheusadam/v2ray-config@main/subs/bundles/verified.txt",
       "ok": true,
-      "links": 494
+      "links": 495
     },
     {
       "name": "pawdroid",
@@ -48,19 +48,20 @@
   "clash_unique_before_tcp": 1059,
   "clash_used": 150,
   "clash_protocols": {
-    "vmess": 2,
-    "ss": 75,
-    "vless": 63,
+    "vless": 60,
+    "ss": 77,
+    "socks5": 2,
+    "http": 1,
     "hysteria2": 9,
     "trojan": 1
   },
-  "v2ray_unique": 2389,
+  "v2ray_unique": 2404,
   "v2ray_used": 300,
   "v2ray_protocols": {
-    "vless": 25,
-    "vmess": 19,
-    "ss": 253,
-    "hy2": 2,
-    "hysteria2": 1
+    "vless": 26,
+    "ss": 251,
+    "vmess": 20,
+    "hysteria2": 2,
+    "hy2": 1
   }
 }
