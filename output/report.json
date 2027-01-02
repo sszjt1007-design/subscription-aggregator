@@ -30,7 +30,7 @@
       "name": "pawdroid",
       "url": "https://cdn.jsdelivr.net/gh/Pawdroid/Free-servers@main/sub",
       "ok": true,
-      "links": 6
+      "links": 20
     },
     {
       "name": "au1rxx",
@@ -55,7 +55,7 @@
     "hysteria2": 9,
     "trojan": 1
   },
-  "v2ray_unique": 2404,
+  "v2ray_unique": 2418,
   "v2ray_used": 300,
   "v2ray_protocols": {
     "vless": 26,
