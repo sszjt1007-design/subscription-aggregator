@@ -5,195 +5,211 @@ log-level: info
 ipv6: true
 proxies:
 - name: node-001
-  server: 154.47.19.26
-  port: 52014
+  server: 195.123.226.21
+  port: 443
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 6589c320-db68-43cd-a273-b46299bab355
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: cloudflare.com
+  servername: gateway.icloud.com
+  reality-opts:
+    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
+    short-id: 77bb0d07bddbc832
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: node-002
+  network: tcp
+  port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-- cipher: aes-256-gcm
-  name: node-002
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.130
-  type: ss
-  udp: true
-- name: node-007
-  type: socks5
-  server: 103.184.113.164
-  port: 62000
-  username: qT46DZLv
-  password: jHsK2gqs
-- name: node-010
-  type: ss
-  server: 178.92.58.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: node-014
-  server: 202.50.253.137
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: node-021
-  server: 79.182.39.16
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  server: 82.47.148.34
+  servername: cloudflare.com
   tls: true
-  reality-opts:
-    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
-    short-id: 2d2598d60447a967
-  servername: e60833x.nl7.h1clayd.click
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /d20896a4ce30
-    host: e60833x.nl7.h1clayd.click
-    mode: auto
-  udp: true
-- name: node-011
-  server: aws22-55f9.ir-learn.com
-  port: 443
   type: vless
-  uuid: dc928b4f-eb57-4323-922f-431402cfb5b6
   udp: true
-  tls: true
-  servername: aws22-55f9.ir-learn.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=kpstb9kellqitkw6ozatix4tljfm503fbha83r6ei3jcc7me00zz1p285s2kphdj
-    headers:
-      Host: aws22-55f9.ir-learn.com
-- name: node-016
-  type: socks5
-  server: 8.210.157.145
-  port: 6666
-  username: '6666'
-  password: '6666'
-- name: node-018
-  type: ss
-  server: 138.199.55.248
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: node-023
-  type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-- name: node-043
-  type: ss
-  server: 79.127.144.65
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: node-044
-  server: 3642abt.pl4.fernpath.top
-  port: 443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: node-006
   type: vless
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
-  udp: true
-  tls: true
-  servername: 3642abt.pl4.fernpath.top
-  reality-opts:
-    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
-    short-id: 1fd40b10222db7e5
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-- name: node-055
-  type: ss
-  server: 151.247.78.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: node-074
-  server: ww.fervian.ir
+  server: 38.244.25.89
   port: 443
-  type: vless
-  uuid: 02f56b3e-0fb0-4ce9-a6fa-fca46fdfcd79
+  uuid: 96acd1f8-8225-4694-82ec-7018285c800d
   udp: true
+  flow: xtls-rprx-vision
   tls: true
   servername: www.cloudflare.com
   reality-opts:
-    public-key: K9gfrPLqa7i0LiikIKrSp6qcUlGsUZ2vRL8at4LFoSs
-    short-id: 11e4c4d6bca470a5
-    support-x25519mlkem768: true
+    public-key: etu3nw9EUlN4zZNQUy_S6e6SWH0XboXoCPIq_XLnwn8
+    short-id: 4786fc78d7727096
   client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: www.cloudflare.com
-    mode: auto
-- name: node-197
-  server: 178.93.212.153
-  port: 19999
+- name: node-014
   type: ss
+  server: 95.155.131.45
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- cipher: aes-256-gcm
-  name: node-012
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.202
-  type: ss
-  udp: true
+- name: node-019
+  type: socks5
+  server: 202.155.99.180
+  port: 62000
+  username: gebHTLF6
+  password: APJ7RmY9
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: node-027
+  name: node-009
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 216.152.155.209
+  server: 91.124.168.7
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: node-031
+- name: node-013
+  type: vless
+  server: leviko-gb5039.shopingggg.ir
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: node-015
+  server: cdn.id.supercell.com
+  port: 443
+  type: vless
+  uuid: c77f2931-db22-4823-b9f8-492b2d8b622c
+  udp: true
+  tls: true
+  servername: dm7i0711dbuto.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /f245f1863fca206ceacb5895
+    headers:
+      Host: dm7i0711dbuto.cloudfront.net
+- name: node-021
   type: ss
-  server: 87.82.61.117
+  server: 167.17.64.89
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: node-040
-  server: 89.125.48.146
-  port: 8443
+- name: node-054
+  type: ss
+  server: 151.245.149.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: node-067
+  server: 188.245.51.173
+  port: 2089
   type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  uuid: 37d5517c-c793-4d5b-a0d4-52b7f0fc3d56
   udp: true
   tls: true
-  servername: nl3.relayhub.icu
+  servername: www.apple.com
+  reality-opts:
+    public-key: W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ
+    short-id: f6a7b8c9
+    support-x25519mlkem768: true
   client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    host: nl3.relayhub.icu
-    mode: packet-up
-- name: node-064
+  network: tcp
+- name: node-058
   type: ss
-  server: 82.47.142.18
+  server: 62.93.166.143
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: node-172
+  server: 83.228.244.116
+  port: 443
+  type: vless
+  uuid: f47b9c3c-7b4a-42da-8696-33d426b68562
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: GPIOKDE4zcYWIiKnsH_2MGI673VWY8t5nFuMC5htYRw
+    short-id: e94651569c57
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+- name: node-098
+  type: ss
+  server: 38.111.114.86
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: node-175
+  server: 108.165.140.148
+  port: 8443
+  type: vless
+  uuid: e7765aef-85f4-4462-a599-a07bbe3919b5
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: w0n2t.anitama.net
+  reality-opts:
+    public-key: KQMDDdGj3hem9JcqiXUvnaWMI27W3VHUyXwPhR3B_CM
+    short-id: a0
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+- name: node-146
+  type: ss
+  server: 178.83.150.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: node-182
+  server: 16.106.48.199
+  port: 2053
+  type: vless
+  uuid: 8ab86707-6dc1-43bc-8a90-39000f8ee7c0
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: aws.amazon.com
+  reality-opts:
+    public-key: IUwuvwwZB62A-Due0C3vUEWXNmZD1oizU4LjWBA_rkI
+    short-id: 855e3367
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+- name: node-162
+  type: ss
+  server: 185.222.203.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: node-171
+  type: ss
+  server: 87.86.208.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: node-174
+  type: ss
+  server: leviko-il7549.shopingggg.ir
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -794,20 +810,6 @@ proxies:
   type: vless
   udp: true
   uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2184784290
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.47.148.34
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: vless-2056837088
@@ -1451,30 +1453,44 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2178548760
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 79.110.53.18
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
   - node-001
   - node-002
-  - node-007
-  - node-010
+  - node-006
   - node-014
+  - node-019
+  - node-009
+  - node-013
+  - node-015
   - node-021
-  - node-011
-  - node-016
-  - node-018
-  - node-023
-  - node-043
-  - node-044
-  - node-055
-  - node-074
-  - node-197
-  - node-012
-  - node-027
-  - node-031
-  - node-040
-  - node-064
+  - node-054
+  - node-067
+  - node-058
+  - node-172
+  - node-098
+  - node-175
+  - node-146
+  - node-182
+  - node-162
+  - node-171
+  - node-174
   - hysteria2-2169104339
   - hysteria2-2219622599
   - hysteria2-1832880265
@@ -1556,7 +1572,6 @@ proxy-groups:
   - vless-2181821056
   - vless-2133240738
   - vless-2117070436
-  - vless-2184784290
   - vless-2056837088
   - vless-2181581207
   - vless-2221417217
@@ -1605,6 +1620,7 @@ proxy-groups:
   - vless-2183387171
   - vless-2173347854
   - vless-2190421530
+  - vless-2178548760
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -1614,24 +1630,24 @@ proxy-groups:
   - AUTO
   - node-001
   - node-002
-  - node-007
-  - node-010
+  - node-006
   - node-014
+  - node-019
+  - node-009
+  - node-013
+  - node-015
   - node-021
-  - node-011
-  - node-016
-  - node-018
-  - node-023
-  - node-043
-  - node-044
-  - node-055
-  - node-074
-  - node-197
-  - node-012
-  - node-027
-  - node-031
-  - node-040
-  - node-064
+  - node-054
+  - node-067
+  - node-058
+  - node-172
+  - node-098
+  - node-175
+  - node-146
+  - node-182
+  - node-162
+  - node-171
+  - node-174
   - hysteria2-2169104339
   - hysteria2-2219622599
   - hysteria2-1832880265
@@ -1713,7 +1729,6 @@ proxy-groups:
   - vless-2181821056
   - vless-2133240738
   - vless-2117070436
-  - vless-2184784290
   - vless-2056837088
   - vless-2181581207
   - vless-2221417217
@@ -1762,6 +1777,7 @@ proxy-groups:
   - vless-2183387171
   - vless-2173347854
   - vless-2190421530
+  - vless-2178548760
 rules:
 - GEOIP,CN,DIRECT
 - MATCH,PROXY

@@ -30,7 +30,7 @@
       "name": "pawdroid",
       "url": "https://cdn.jsdelivr.net/gh/Pawdroid/Free-servers@main/sub",
       "ok": true,
-      "links": 20
+      "links": 6
     },
     {
       "name": "au1rxx",
@@ -45,23 +45,23 @@
       "links": 4
     }
   ],
-  "clash_unique_before_tcp": 1059,
+  "clash_unique_before_tcp": 1060,
   "clash_used": 150,
   "clash_protocols": {
-    "vless": 60,
-    "ss": 77,
-    "socks5": 2,
-    "http": 1,
+    "vless": 63,
+    "ss": 76,
+    "socks5": 1,
     "hysteria2": 9,
     "trojan": 1
   },
-  "v2ray_unique": 2418,
+  "v2ray_unique": 2409,
   "v2ray_used": 300,
   "v2ray_protocols": {
-    "vless": 26,
-    "ss": 251,
-    "vmess": 20,
+    "ss": 246,
+    "vless": 24,
+    "vmess": 25,
     "hysteria2": 2,
-    "hy2": 1
+    "tuic": 1,
+    "hy2": 2
   }
 }
